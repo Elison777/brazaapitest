@@ -1,0 +1,31 @@
+{
+  "name": "api-whatsapp",
+  "version": "1.0.0",
+  "description": "API de WhatsApp em Node.js (sem Docker) - tudo em português",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "iniciar": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "api",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-session": "^1.19.0",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "qrcode": "^1.5.3",
+    "qrcode-terminal": "^0.12.0",
+    "socket.io": "^4.8.3",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}

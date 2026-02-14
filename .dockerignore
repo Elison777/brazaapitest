@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+sessao-whatsapp
+sessao-whatsapp-*
+session
+*.log
+.DS_Store
+public/Video Login/
+start.cmd
+start-kill-and-run.ps1
+start-kill-and-run.cmd
